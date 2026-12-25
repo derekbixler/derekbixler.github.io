@@ -11,8 +11,7 @@ project:
 website:
   title: "Derek Bixler"
   description: "Derek Bixler is a Ph.D. student in political science at the University of Oklahoma who studies Congress, the executive branch, and American political development."
-  # Fill in your public address once you have it, then remove the "#".
-  # site-url: https://YOUR-USERNAME.github.io
+  site-url: https://derekbixler.github.io
   favicon: images/favicon.png
   open-graph:
     image: images/preview.png

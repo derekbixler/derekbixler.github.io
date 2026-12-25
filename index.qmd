@@ -46,7 +46,6 @@ My dissertation studies conflict between Congress and the executive branch throu
 ::: {.contents}
 - ["Designed to Constrain: Reconsidering the 1990 Budget Agreement"]{.entry} [Working paper]{.status}
 - ["Congress and the Power of the Purse," with Michael H. Crespin and Charles J. Finocchiaro, in [*New Directions in Congressional Politics*](https://www.routledge.com/New-Directions-in-Congressional-Politics/Carson-Lynch/p/book/9781041295983)]{.entry} [Forthcoming]{.status}
-- ["Is There a Commonplace Understanding of Urban-Rural?"]{.entry} [Working paper]{.status}
 :::
 
 [More about my research](research.qmd)
