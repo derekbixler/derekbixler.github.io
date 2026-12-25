@@ -13,7 +13,7 @@ body-classes: home
 
 University of Oklahoma
 
-Congress, the executive branch, and American political development
+Congress, interbranch relations, and American political development
 :::
 
 ![](images/capitol.svg){.capitol fig-alt="Line drawing of the east front of the United States Capitol"}
@@ -26,9 +26,9 @@ Congress, the executive branch, and American political development
 :::
 
 ::: {.bio}
-I study the U.S. Congress and its relations with the executive branch. My research asks how American political institutions develop over time.
+I study the U.S. Congress and its relations with the executive branch through a historical lens.
 
-I am a doctoral student at the University of Oklahoma, where I hold a graduate fellowship at the Carl Albert Congressional Research and Studies Center. I work with archival records alongside survey and quantitative data. My fields are American politics, public policy, and political methodology, and Charles Finocchiaro chairs my dissertation committee.
+I am a doctoral student at the University of Oklahoma, where I am a graduate fellow at the Carl Albert Congressional Research and Studies Center. My fields are American politics, public policy, and political methodology, and Charles Finocchiaro chairs my dissertation committee. I have a methodological interest in using archival evidence to study American politics.
 
 Before the Ph.D., I spent two years at the University of Kansas as Graduate Program Coordinator in the School of Public Affairs and Administration, advising MPA, MUP, and Ph.D. students. I hold a Master of Public Service from the University of Arkansas Clinton School of Public Service and a B.A. in Letters, *summa cum laude*, from the University of Oklahoma.
 
@@ -52,6 +52,6 @@ My dissertation studies conflict between Congress and the executive branch throu
 
 ## Teaching
 
-I was the graduate teaching assistant for lab sections of American Federal Government in 2025--26. In fall 2026 I was Community Engagement Fellow for the Oklahoma City Exit Poll, a course in which OU students work as field researchers on Election Day.
+I was the graduate teaching assistant for multiple lab sections of American Federal Government in 2025--26. In fall 2026 I was a Community Engagement Fellow for OU's Oklahoma City Exit Poll course, in which we train OU students to work as field researchers on Election Day.
 
 [More about my teaching](teaching.qmd)
