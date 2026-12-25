@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - theme/fonts/*
+    - images/*
+    - files/*
+
+website:
+  title: "Derek Bixler"
+  description: "Derek Bixler is a Ph.D. student in political science at the University of Oklahoma who studies Congress, the executive branch, and American political development."
+  # Fill in your public address once you have it, then remove the "#".
+  # site-url: https://YOUR-USERNAME.github.io
+  favicon: images/favicon.png
+  open-graph:
+    image: images/preview.png
+  page-navigation: false
+  navbar:
+    collapse: false
+    search: false
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    center: |
+      Derek Bixler, Department of Political Science, University of Oklahoma. [wdbixler@ou.edu](mailto:wdbixler@ou.edu)
+
+format:
+  html:
+    theme: [default, theme/site.scss]
+    css: theme/fonts.css
+    title-block-banner: true
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-newwindow: false
