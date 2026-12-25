@@ -3,7 +3,7 @@ title: "Research"
 body-classes: research
 ---
 
-I work on American political development, the U.S. Congress, and relations between the legislative and executive branches. I am also interested in American political economy, archival methods, influences on public policy outcomes, and party primaries.
+I work on American political development, the U.S. Congress, and relations between the legislative and executive branches. I am also interested in American political economy, archival methods, and influences on public policy outcomes.
 
 ## Dissertation
 
@@ -34,7 +34,7 @@ January 2027
 2026
 :   "Congressional Responsiveness to the Opioid Epidemic." Midwest Political Science Association Annual Conference. Tests whether members of Congress from districts hit harder by the epidemic were more likely to sponsor or cosponsor legislation addressing it.
 
-## Earlier theses
+## Earlier academic work
 
 2023
 :   *The First Year Experience in Higher Education.* Capstone thesis, University of Arkansas Clinton School of Public Service. Advisor: Nichola Driver.
